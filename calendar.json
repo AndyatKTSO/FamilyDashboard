@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:01:14.996957+00:00",
+  "updated": "2026-12-06T15:15:43.108510+00:00",
   "events": [
     {
       "title": "F: Zirkus Monti",
@@ -446,9 +446,27 @@
       "allDay": false
     },
     {
+      "title": "M: Ganzer Tag Arbeiten",
+      "start": "2027-01-23T08:00:00+01:00",
+      "end": "2027-01-23T16:00:00+01:00",
+      "allDay": false
+    },
+    {
       "title": "F: Banausiade",
       "start": "2027-01-29T18:00:00+01:00",
       "end": "2027-01-29T23:00:00+01:00",
+      "allDay": false
+    },
+    {
+      "title": "M: Ganzer Tag Arbeiten",
+      "start": "2027-02-20T08:30:00+01:00",
+      "end": "2027-02-20T16:00:00+01:00",
+      "allDay": false
+    },
+    {
+      "title": "M: Ganzer Tag Arbeiten",
+      "start": "2027-03-20T08:30:00+01:00",
+      "end": "2027-03-20T16:00:00+01:00",
       "allDay": false
     },
     {
