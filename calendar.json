@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:01:12.366655+00:00",
+  "updated": "2026-12-08T20:15:42.932554+00:00",
   "events": [
     {
       "title": "Lotto Gretzenbach",
@@ -455,6 +455,18 @@
       "title": "M: Frauenarzt",
       "start": "2027-04-07T09:15:00+02:00",
       "end": "2027-04-07T10:15:00+02:00",
+      "allDay": false
+    },
+    {
+      "title": "S: Theater Aufführung",
+      "start": "2027-06-19T17:00:00+02:00",
+      "end": "2027-06-19T18:00:00+02:00",
+      "allDay": false
+    },
+    {
+      "title": "S: Theater Aufführung",
+      "start": "2027-06-20T17:00:00+02:00",
+      "end": "2027-06-20T18:00:00+02:00",
       "allDay": false
     },
     {
