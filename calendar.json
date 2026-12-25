@@ -1,12 +1,6 @@
 {
-  "updated": "2026-12-25T07:15:52.012730+00:00",
+  "updated": "2026-12-25T07:31:08.227497+00:00",
   "events": [
-    {
-      "title": "M: ganzer Tag Arbeiten",
-      "start": "2026-11-10T08:30:00+01:00",
-      "end": "2026-11-10T18:30:00+01:00",
-      "allDay": false
-    },
     {
       "title": "M: ganzer Tag Arbeiten",
       "start": "2026-11-11T08:30:00+01:00",
