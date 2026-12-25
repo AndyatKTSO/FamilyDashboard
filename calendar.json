@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:01:20.412362+00:00",
+  "updated": "2026-12-25T13:15:55.052180+00:00",
   "events": [
     {
       "title": "M: ganzer Tag Arbeiten",
@@ -362,9 +362,51 @@
       "allDay": false
     },
     {
+      "title": "M: Ganzer Tag Arbeiten",
+      "start": "2027-01-11T08:30:00+01:00",
+      "end": "2027-01-11T18:30:00+01:00",
+      "allDay": false
+    },
+    {
+      "title": "M: Ganzer Tag Arbeiten",
+      "start": "2027-01-12T08:30:00+01:00",
+      "end": "2027-01-12T18:30:00+01:00",
+      "allDay": false
+    },
+    {
+      "title": "M: Nachmittag Arbeiten",
+      "start": "2027-01-13T13:30:00+01:00",
+      "end": "2027-01-13T18:30:00+01:00",
+      "allDay": false
+    },
+    {
+      "title": "M: Nachmittag Arbeiten",
+      "start": "2027-01-15T13:30:00+01:00",
+      "end": "2027-01-15T18:30:00+01:00",
+      "allDay": false
+    },
+    {
       "title": "Hilari",
       "start": "2027-01-16T23:00:00+01:00",
       "end": "2027-01-17T13:00:00+01:00",
+      "allDay": false
+    },
+    {
+      "title": "M: Ganzer Tag Arbeiten",
+      "start": "2027-01-18T08:30:00+01:00",
+      "end": "2027-01-18T18:30:00+01:00",
+      "allDay": false
+    },
+    {
+      "title": "M: Nachmittag arbeiten",
+      "start": "2027-01-20T13:30:00+01:00",
+      "end": "2027-01-20T18:30:00+01:00",
+      "allDay": false
+    },
+    {
+      "title": "M: Nachmittag arbeiten",
+      "start": "2027-01-22T13:30:00+01:00",
+      "end": "2027-01-22T18:30:00+01:00",
       "allDay": false
     },
     {
@@ -374,9 +416,33 @@
       "allDay": false
     },
     {
+      "title": "M: Ganzer Tag Arbeiten",
+      "start": "2027-01-25T08:30:00+01:00",
+      "end": "2027-01-25T18:30:00+01:00",
+      "allDay": false
+    },
+    {
+      "title": "M: Nachmittag arbeiten",
+      "start": "2027-01-26T13:30:00+01:00",
+      "end": "2027-01-26T18:30:00+01:00",
+      "allDay": false
+    },
+    {
       "title": "M: Massage 19:30",
       "start": "2027-01-26T18:30:00+01:00",
       "end": "2027-01-26T19:30:00+01:00",
+      "allDay": false
+    },
+    {
+      "title": "M: Ganzer Tag Arbeiten",
+      "start": "2027-01-27T08:30:00+01:00",
+      "end": "2027-01-27T18:30:00+01:00",
+      "allDay": false
+    },
+    {
+      "title": "M: Nachmittag arbeiten",
+      "start": "2027-01-29T13:30:00+01:00",
+      "end": "2027-01-29T18:30:00+01:00",
       "allDay": false
     },
     {
